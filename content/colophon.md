@@ -7,6 +7,6 @@ This website is set in [Source Sans 3](https://github.com/adobe-fonts/source-san
 
 It is built using the [Hugo](https://gohugo.io/) static site generator, styled with [Tailwind CSS](https://tailwindcss.com/), and hosted on [DigitalOcean](https://www.digitalocean.com/products/droplets).
 
-You can view the [source code on GitHub](https://github.com/johnjago/johnjago.com/).
+Everything is hand-crafted. No LLMs.
 
-All words and code are written by me, not an LLM.
+You can view the [source code on GitHub](https://github.com/johnjago/johnjago.com/).
